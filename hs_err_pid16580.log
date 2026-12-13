@@ -1,0 +1,202 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes for AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:44), pid=16580, tid=17496
+#
+# JRE version:  (17.0.10+11) (build )
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (17.0.10+11-LTS-240, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dfile.encoding=UTF-8 --module-path=C:\Users\laptop\Documents\NetBeansProjects\Bank Management System\build\classes bank.management.system.Login
+
+Host: Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz, 4 cores, 7G,  Windows 10 , 64 bit Build 19041 (10.0.19041.5915)
+Time: Thu Jan 15 23:45:56 2026 South Africa Standard Time elapsed time: 0.016350 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000001527fa44290):  JavaThread "Unknown thread" [_thread_in_vm, id=17496, stack(0x000000219ee00000,0x000000219ef00000)]
+
+Stack: [0x000000219ee00000,0x000000219ef00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x677a5a]
+V  [jvm.dll+0x7d8b2d]
+V  [jvm.dll+0x7da48e]
+V  [jvm.dll+0x7daaf3]
+V  [jvm.dll+0x2455ff]
+V  [jvm.dll+0xa5173]
+V  [jvm.dll+0x2d5bd7]
+V  [jvm.dll+0x7aa51c]
+V  [jvm.dll+0x367911]
+V  [jvm.dll+0x789639]
+V  [jvm.dll+0x3eb30f]
+V  [jvm.dll+0x3ecd91]
+C  [jli.dll+0x5297]
+C  [ucrtbase.dll+0x21bb2]
+C  [KERNEL32.DLL+0x17374]
+C  [ntdll.dll+0x4cc91]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffbe3586a18, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x000001527fa44290 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=17496, stack(0x000000219ee00000,0x000000219ef00000)]
+
+Threads with active compile tasks:
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000000000000, size: 0 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Empty>
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Events (1 events):
+Event: 0.009 Loaded shared library C:\Program Files\Java\jdk-17\bin\java.dll
+
+
+Dynamic libraries:
+0x00007ff73f370000 - 0x00007ff73f380000 	C:\Program Files\Java\jdk-17\bin\java.exe
+0x00007ffc6e550000 - 0x00007ffc6e748000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffc6cca0000 - 0x00007ffc6cd62000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffc6bd70000 - 0x00007ffc6c066000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffc6c190000 - 0x00007ffc6c290000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffc60d70000 - 0x00007ffc60d89000 	C:\Program Files\Java\jdk-17\bin\jli.dll
+0x00007ffc5f090000 - 0x00007ffc5f0ab000 	C:\Program Files\Java\jdk-17\bin\VCRUNTIME140.dll
+0x00007ffc6c650000 - 0x00007ffc6c701000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffc6e370000 - 0x00007ffc6e40e000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffc6e2d0000 - 0x00007ffc6e36f000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffc6cdd0000 - 0x00007ffc6cef0000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffc6bd40000 - 0x00007ffc6bd67000 	C:\WINDOWS\System32\bcrypt.dll
+0x00007ffc6d8c0000 - 0x00007ffc6da61000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffc51620000 - 0x00007ffc518bb000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_60b8a6cb71f64256\COMCTL32.dll
+0x00007ffc6c460000 - 0x00007ffc6c482000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffc6cef0000 - 0x00007ffc6cf1b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffc6c340000 - 0x00007ffc6c459000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffc6c0f0000 - 0x00007ffc6c18d000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffc5dab0000 - 0x00007ffc5daba000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffc6e410000 - 0x00007ffc6e43f000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffc5f0b0000 - 0x00007ffc5f0bc000 	C:\Program Files\Java\jdk-17\bin\vcruntime140_1.dll
+0x00007ffc30d80000 - 0x00007ffc30e0e000 	C:\Program Files\Java\jdk-17\bin\msvcp140.dll
+0x00007ffbe2ad0000 - 0x00007ffbe36af000 	C:\Program Files\Java\jdk-17\bin\server\jvm.dll
+0x00007ffc6da70000 - 0x00007ffc6da78000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffc4abf0000 - 0x00007ffc4abf9000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ffc6d850000 - 0x00007ffc6d8bb000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffc51960000 - 0x00007ffc51987000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffc6a420000 - 0x00007ffc6a432000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffc5f080000 - 0x00007ffc5f08a000 	C:\Program Files\Java\jdk-17\bin\jimage.dll
+0x00007ffc658f0000 - 0x00007ffc65af1000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffc5e8e0000 - 0x00007ffc5e914000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffc6c4e0000 - 0x00007ffc6c562000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffc43930000 - 0x00007ffc43955000 	C:\Program Files\Java\jdk-17\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_60b8a6cb71f64256;C:\Program Files\Java\jdk-17\bin\server
+
+VM Arguments:
+jvm_args: -Dfile.encoding=UTF-8 --module-path=C:\Users\laptop\Documents\NetBeansProjects\Bank Management System\build\classes 
+java_command: bank.management.system.Login
+java_class_path (initial): C:\Users\laptop\Documents\NetBeansProjects\Bank Management System\build\classes
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 3                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 1                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 4                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 134217728                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 2118123520                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5832780                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122912730                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122912730                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 2118123520                             {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk-17
+PATH=C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\Microsoft SQL Server\110\Tools\Binn\;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Users\laptop\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\laptop\AppData\Local\Programs\Python\Python313\;C:\Users\laptop\AppData\Local\Programs\Python\Launcher\;C:\Users\laptop\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;;D:\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1.2\bin;;C:\Users\laptop\AppData\Roaming\npm;C:\Users\laptop\AppData\Local\Programs\cursor\resources\app\bin
+USERNAME=laptop
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 78 Stepping 3, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 10 , 64 bit Build 19041 (10.0.19041.5915)
+OS uptime: 0 days 1:08 hours
+
+CPU: total 4 (initial active 4) (2 cores per cpu, 2 threads per core) family 6 model 78 stepping 3 microcode 0xcc, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, rtm, adx, fma, vzeroupper, clflush, clflushopt
+
+Memory: 4k page, system-wide physical 8072M (944M free)
+TotalPageFile size 16264M (AvailPageFile size 7M)
+current process WorkingSet (physical memory assigned to process): 9M, peak: 9M
+current process commit charge ("private bytes"): 13M, peak: 14M
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (17.0.10+11-LTS-240) for windows-amd64 JRE (17.0.10+11-LTS-240), built on Dec 19 2023 21:47:25 by "mach5one" with MS VC++ 17.1 (VS2022)
+
+END.
